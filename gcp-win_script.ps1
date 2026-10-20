@@ -22,8 +22,3 @@ if (-not (Get-LocalGroupMember -Group $AdminGroup.Name |
     Where-Object { $_.SID.Value -eq $User.SID.Value })) {
     Add-LocalGroupMember -Group $AdminGroup.Name -Member $User
 }
-
-# Set hostname
-if ($env:COMPUTERNAME -ne "desk") {
-    Rename-Computer -NewName "desk" -Force
-}
