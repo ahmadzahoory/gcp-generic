@@ -14,7 +14,7 @@ if ! id gcpadmin >/dev/null 2>&1; then
 fi
 usermod -aG sudo gcpadmin
 
-# Set administrator password (lab only)
+# Set administrator password
 printf '%s\n' 'gcpadmin:lab-password' | chpasswd
 
 # Enable passwordless sudo
